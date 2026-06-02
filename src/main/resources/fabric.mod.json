@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "motc",
+  "version": "${version}",
+  "name": "ModOnTheClockTower",
+  "description": "pretend theres a proper mod description here",
+  "contributors": [
+    {"name": "Example Contributor 1"},
+    {"name": "Example Contributor 2"},
+    {"name": "Lycanea", "contact": {"email": "lyca@lycanea.dev", "homepage": "https://lycanea.dev"}}
+  ],
+  "contact": {
+    "sources": "https://github.com/ombre77/ModOnTheClockTower",
+    "issues": "https://github.com/ombre77/ModOnTheClockTower/issues"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/motc/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.ody.motc.Motc"
+    ],
+    "modmenu": [
+      "net.ody.motc.ModMenu"
+    ]
+  },
+  "mixins": [
+    "motc.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "yet_another_config_lib_v3": "*"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}
